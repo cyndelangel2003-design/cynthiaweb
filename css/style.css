@@ -1,0 +1,278 @@
+/* ==========================================================================
+   1. ESTILOS GENERALES Y BASE
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fbf7ff; /* Fondo blanco con un ligero toque lila */
+    color: #3c244d; /* Texto en un tono morado muy oscuro para mejor lectura */
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. ENCABEZADO Y MENÚ DE NAVEGACIÓN
+   ========================================================================== */
+.bloque-superior {
+    background-color: #9d4edd; /* Morado claro / Lila vibrante */
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(157, 78, 221, 0.15);
+}
+
+.bloque-superior h1 {
+    margin: 0 0 15px 0;
+    font-size: 2rem;
+}
+
+.menu-navegacion ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-navegacion ul li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.menu-navegacion ul li a {
+    color: #f7e6ff; /* Letras del menú en rosa/lila muy pálido */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.3s ease, border-bottom 0.2s ease;
+    padding-bottom: 5px;
+}
+
+.menu-navegacion ul li a:hover {
+    color: white;
+    border-bottom: 2px solid #ff9233; /* Subrayado rosa encendido al pasar el cursor */
+}
+
+/* ==========================================================================
+   3. ESTRUCTURA DE CONTENIDO Y TARJETAS
+   ========================================================================== */
+.contenido {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.tarjeta, .contenedor-formulario {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(157, 78, 221, 0.05);
+}
+
+.tarjeta h2, .contenedor-formulario h3 {
+    color: #7b2cbf; /* Títulos secundarios en morado */
+    margin-top: 0;
+    border-bottom: 2px solid #fff0f5; /* Línea divisoria en rosa pastel */
+    padding-bottom: 10px;
+}
+
+.tarjeta ul {
+    padding-left: 20px;
+}
+
+.tarjeta ul li {
+    margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   4. ESTILOS DE TABLAS (Para tabla.html)
+   ========================================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #f3e8ff; /* Bordes de celdas en lila suave */
+}
+
+th {
+    background-color: #9d4edd; /* Encabezado de la tabla morado */
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #fff0f5; /* Fila se ilumina en rosa pastel al pasar el cursor */
+}
+
+/* ==========================================================================
+   5. FORMULARIO DE ENCUESTA Y BOTÓN VERDE
+   ========================================================================== */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #5a3866;
+}
+
+.input-group input, .input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0d0ea; /* Borde lila suave */
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    background-color: #fffbfe;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-group input:focus, .input-group textarea:focus {
+    outline: none;
+    border-color: #ff69b4; /* El borde cambia a rosa brillante al escribir */
+    box-shadow: 0 0 5px rgba(255, 105, 180, 0.25);
+}
+
+.btn-enviar {
+    background-color: #28a745; /* Mantiene el verde original para denotar éxito */
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #218838;
+}
+
+.btn-enviar:active {
+    transform: scale(0.98);
+}
+
+/* ==========================================================================
+   6. ANUNCIO DE COMPLETADO (INTERACTIVO)
+   ========================================================================== */
+.oculto {
+    display: none;
+}
+
+.visible {
+    display: block;
+    color: #155724;
+    font-weight: bold;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 6px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   7. PIE DE PÁGINA (FOOTER)
+   ========================================================================== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #24142c; /* Fondo morado ultra oscuro para balancear */
+    color: #d1bfe3;
+    font-size: 0.9rem;
+    margin-top: 50px;
+}
+
+/* ==========================================================================
+   8. ESTILOS MEJORADOS PARA EL CARRUSEL
+   ========================================================================== */
+.seccion-galeria {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(157, 78, 221, 0.05);
+    text-align: center;
+}
+
+.titulo-galeria {
+    color: #7b2cbf; /* Título de la galería morado */
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.carrusel-ventana {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(123, 44, 191, 0.1);
+}
+
+.carrusel-riel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+}
+
+.carrusel-tarjeta {
+    min-width: 100%;
+    box-sizing: border-box;
+    background: #fff;
+    padding-bottom: 10px;
+}
+
+.carrusel-tarjeta img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.carrusel-texto {
+    margin: 10px 0 0 0;
+    font-weight: bold;
+    color: #5a3866;
+}
+
+.carrusel-botones {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.carrusel-control-btn {
+    background-color: #ff69b4; /* Botones del carrusel en rosa chicle bonito */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.carrusel-control-btn:hover {
+    background-color: #e04494; /* Rosa un poco más oscuro al pasar el cursor */
+}
+

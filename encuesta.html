@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odontología - Campo Laboral</title>
+    <!-- Conexión a la carpeta css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="bloque-superior">
+        <h1>Oferta Académica de Odontología</h1>
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="universidades.html">Universidades</a></li>
+                <li><a href="tabla.html">Tabla</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main class="contenido">
+        <section class="tarjeta">
+            <h2>Áreas de Desempeño Profesional</h2>
+            <p>El egresado en odontología cuenta con un campo laboral diversificado y autónomo:</p>
+            <ul>
+                <li><strong>Consultorio Privado Independiente:</strong> Gestión de su propia empresa de salud dental.</li>
+                <li><strong>Servicios del Sector Público:</strong> Atención hospitalaria en organismos como el IMSS, ISSSTE o la Secretaría de Salud.</li>
+                <li><strong>Odontología Legal y Forense:</strong> Identificación humana a través de peritajes y registros estomatológicos.</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN DE LA ENCUESTA -->
+        <div class="contenedor-formulario">
+            <h3>Registro e Información de Aspirantes</h3>
+            <form id="formulario-contacto">
+                <div class="input-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ingresa tus nombres y apellidos">
+                </div>
+                
+                <div class="input-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+                </div>
+                
+                <div class="input-group">
+                    <label for="mensaje">Consulta o Comentarios:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Escribe tus dudas sobre el plan de estudios..."></textarea>
+                </div>
+                
+                <button type="submit" id="btn-enviar" class="btn-enviar">Enviar Información</button>
+            </form>
+            
+            <!-- ANUNCIO DE COMPLETADO -->
+            <div id="mensaje-exito" class="oculto">¡Datos registrados exitosamente en la base de datos!</div>
+        </div>
+    </main>
+
+    <footer>
+        <p>©️ 2026 - Guía Académica de Odontología.</p>
+    </footer>
+
+    <!-- Conexión a la carpeta js -->
+    <script src="js/script.js"></script>
+</body>
+</html>
